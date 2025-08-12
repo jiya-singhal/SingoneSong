@@ -263,9 +263,6 @@ Testing was done via Swagger UI at http://127.0.0.1:8001/docs using sample audio
 | Advanced Feature Extraction (Bonus B) | ❌            |
 
 ---
-Got it — here’s your README with the **Design Decisions** section cleanly integrated right before “📌 Possible Improvements” so it flows naturally.
-
----
 
 ## **Design Decisions**
 
