@@ -13,7 +13,7 @@ It is designed for music or audio datasets where quick retrieval and mood-based 
 
 ---
 
-## 🚀 Features Implemented
+##  Features Implemented
 
 ### **Core Requirements**
 
