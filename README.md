@@ -35,7 +35,7 @@ It is designed for music or audio datasets where quick retrieval and mood-based 
 * **FastAPI Endpoints**
 
   * `/upload` → Upload and process audio.
-  * `/search/similar` → Retrieve most similar tracks given a track ID.
+  * `/search/by_audio` → Retrieve most similar tracks given a track ID.
 
 ---
 
