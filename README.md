@@ -84,7 +84,7 @@ It is designed for music or audio datasets where quick retrieval and mood-based 
 
    - By audio ID (/by_audio)
    - By feature ranges (/by_ranges)
-       → The assignment only required one search method, but you built both.
+      
 
 * Result limiting to top 5 automatically.
 
